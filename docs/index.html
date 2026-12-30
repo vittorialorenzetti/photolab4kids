@@ -34,7 +34,7 @@
       <a href="#opere">Le opere</a>
       <a href="#percorsi">Percorsi</a>
       <a class="menu__contatti" href="#contatti">Contatti</a>
-      <a class="menu__sostieni" href="sostieni/">Sostieni un percorso</a>
+      <a class="menu__sostieni" href="#sostieni">Sostieni un percorso</a>
     </nav>
   </header>
 
@@ -234,16 +234,16 @@
             <p>Disegnando il proprio ritratto, ogni linea diventa un'occasione per conoscersi un po' di più.</p>
             <p class="facce__manifesto">Non facce perfette. Non copie. Ma facce piene di <span class="c1">colori</span>, <span class="c2">emozioni</span>, <span class="c3">immaginazione</span>, <span class="c4">memorie</span>, <span class="c5">curiosità</span> e <span class="c6">possibilità</span>.</p>
           </div>
-          <img class="faccia f1" src="assets/img/autoritratto-01.webp" width="547" height="486" loading="lazy" alt="Autoritratto: un volto viola con grandi orecchie e un sorriso.">
-          <img class="faccia f2" src="assets/img/autoritratto-02.webp" width="479" height="626" loading="lazy" alt="Autoritratto: una bambina con i capelli grigi, la maglia rossa e la gonna gialla.">
-          <img class="faccia f3" src="assets/img/autoritratto-03.webp" width="446" height="658" loading="lazy" alt="Autoritratto: un volto giallo sorridente con la maglia rossa.">
-          <img class="faccia f4" src="assets/img/autoritratto-04.webp" width="213" height="686" loading="lazy" alt="Autoritratto: una bambina bionda, in piedi, con i jeans.">
-          <img class="faccia f5" src="assets/img/autoritratto-05.webp" width="306" height="558" loading="lazy" alt="Autoritratto: un viso con lo chignon castano.">
-          <img class="faccia f6" src="assets/img/autoritratto-06.webp" width="316" height="480" loading="lazy" alt="Autoritratto: un viso rosa con un cappello.">
-          <img class="faccia f7" src="assets/img/autoritratto-07.webp" width="317" height="598" loading="lazy" alt="Autoritratto: un bambino con la testa rosa e la maglia arancione.">
-          <img class="faccia f8" src="assets/img/autoritratto-08.webp" width="287" height="441" loading="lazy" alt="Autoritratto: una bambina con i capelli castani e la maglia rosa.">
-          <img class="faccia f9" src="assets/img/autoritratto-09.webp" width="416" height="620" loading="lazy" alt="Autoritratto: un viso rosa su un corpo nero, scuro come un sasso.">
-          <img class="faccia f10" src="assets/img/autoritratto-10.webp" width="411" height="592" loading="lazy" alt="Autoritratto: una bambina con i capelli arancioni e la maglia verde chiaro.">
+          <img class="faccia f1" src="assets/img/autoritratto-01.webp" width="547" height="486" fetchpriority="low" decoding="async" alt="Autoritratto: un volto viola con grandi orecchie e un sorriso.">
+          <img class="faccia f2" src="assets/img/autoritratto-02.webp" width="479" height="626" fetchpriority="low" decoding="async" alt="Autoritratto: una bambina con i capelli grigi, la maglia rossa e la gonna gialla.">
+          <img class="faccia f3" src="assets/img/autoritratto-03.webp" width="446" height="658" fetchpriority="low" decoding="async" alt="Autoritratto: un volto giallo sorridente con la maglia rossa.">
+          <img class="faccia f4" src="assets/img/autoritratto-04.webp" width="213" height="686" fetchpriority="low" decoding="async" alt="Autoritratto: una bambina bionda, in piedi, con i jeans.">
+          <img class="faccia f5" src="assets/img/autoritratto-05.webp" width="306" height="558" fetchpriority="low" decoding="async" alt="Autoritratto: un viso con lo chignon castano.">
+          <img class="faccia f6" src="assets/img/autoritratto-06.webp" width="316" height="480" fetchpriority="low" decoding="async" alt="Autoritratto: un viso rosa con un cappello.">
+          <img class="faccia f7" src="assets/img/autoritratto-07.webp" width="317" height="598" fetchpriority="low" decoding="async" alt="Autoritratto: un bambino con la testa rosa e la maglia arancione.">
+          <img class="faccia f8" src="assets/img/autoritratto-08.webp" width="287" height="441" fetchpriority="low" decoding="async" alt="Autoritratto: una bambina con i capelli castani e la maglia rosa.">
+          <img class="faccia f9" src="assets/img/autoritratto-09.webp" width="416" height="620" fetchpriority="low" decoding="async" alt="Autoritratto: un viso rosa su un corpo nero, scuro come un sasso.">
+          <img class="faccia f10" src="assets/img/autoritratto-10.webp" width="411" height="592" fetchpriority="low" decoding="async" alt="Autoritratto: una bambina con i capelli arancioni e la maglia verde chiaro.">
         </div>
       </section>
 
@@ -395,6 +395,7 @@
       <p class="etichetta"><span>09</span> Percorsi</p>
       <h2 id="formati-titolo">Non un anno intero: <em>un rullino alla volta.</em></h2>
       <p class="formati__intro">Il laboratorio entra a scuola per il tempo che serve, senza occupare tutto l'anno scolastico. Tre formati, da scegliere con la scuola.</p>
+      <p class="formati__costo">Ogni percorso ha un costo, e tante strade per sostenerlo. <a href="#sostieni">Scopri quali</a></p>
       <ul class="rullini">
         <li class="rullino">
           <p class="rullino__bordo" aria-hidden="true">PHOTOLAB 400 ▸ 36</p>
@@ -429,15 +430,44 @@
       </ul>
     </section>
 
-    <!-- SOSTIENI — fondazioni e aziende; le donazioni libere hanno la loro pagina, sostieni/ -->
+    <!-- SOSTIENI — il laboratorio ha un costo: le quattro strade per sostenerlo; le donazioni libere hanno la loro pagina, sostieni/ -->
     <section class="sostieni" id="sostieni" aria-labelledby="sostieni-titolo">
       <p class="etichetta"><span>10</span> Sostieni un percorso</p>
-      <h2 id="sostieni-titolo">Portare il laboratorio <em>in più scuole possibile.</em></h2>
+      <div class="sostieni__testa">
+        <div>
+          <h2 id="sostieni-titolo">Ogni laboratorio comincia <em>da qualcuno che ci crede.</em></h2>
+          <p class="grande sostieni__intro">Portare PhotoLab4Kids in classe ha un costo: dietro ogni percorso ci sono tempo, materiali e cura. Ma le strade per farlo arrivare ai bambini sono tante, e quella giusta la cerchiamo insieme.</p>
+        </div>
+        <div class="sostieni__opere" aria-hidden="true">
+          <img src="assets/img/autoritratto-01.webp" width="547" height="486" loading="lazy" alt="">
+          <img src="assets/img/autoritratto-10.webp" width="411" height="592" loading="lazy" alt="">
+        </div>
+      </div>
+      <ul class="modi">
+        <li>
+          <h3>La scuola</h3>
+          <p>Lo sceglie per le sue classi e lo sostiene con i propri fondi, nell'offerta formativa o in un progetto d'istituto.</p>
+        </li>
+        <li>
+          <h3>Un bando</h3>
+          <p>Il laboratorio può diventare parte di un progetto più grande, con i bandi nazionali ed europei come Agenda Nord. Vi aiutiamo noi a raccontarlo.</p>
+        </li>
+        <li>
+          <h3>Uno sponsor</h3>
+          <p>Una fondazione, un'azienda o un ente del territorio prende a cuore il progetto e lo offre a una o più classi.</p>
+        </li>
+        <li>
+          <h3>I genitori, e chi ci vuole bene</h3>
+          <p>Un gruppo di mamme e papà che lo vorrebbe nella scuola dei propri figli, un'azienda, chiunque ci creda: ogni donazione, piccola o grande, ci avvicina a una classe.</p>
+        </li>
+      </ul>
       <div class="sostieni__colonne">
         <div>
-          <p class="grande">PhotoLab4Kids entra nelle scuole grazie a fondazioni, enti e aziende che scelgono di sostenerlo.</p>
-          <p>Ogni percorso finanziato è una classe che impara a fermarsi davanti alle immagini, a leggerle e a usarle per raccontarsi.</p>
-          <a class="bottone" href="sostieni/">Sostieni un percorso</a>
+          <p class="grande">Ti piacerebbe vederlo nella tua scuola? Raccontaci della tua classe: al resto pensiamo insieme.</p>
+          <p class="sostieni__azioni">
+            <a class="bottone" href="mailto:info@vittorialorenzetti.com?subject=PhotoLab4Kids%20nella%20mia%20scuola">Chiedi informazioni e costi</a>
+            <a class="bottone bottone--contorno" href="sostieni/">Fai una donazione</a>
+          </p>
         </div>
         <aside class="sostenitori" aria-labelledby="sostenitori-titolo">
           <h3 id="sostenitori-titolo">Il laboratorio di fotografia e creatività presso la scuola Rigutini di Novara è realizzato grazie al sostegno di</h3>

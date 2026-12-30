@@ -26,9 +26,10 @@ Il sito ne fa il suo linguaggio:
   (ogni sogno merita spazio).
 - **Ritratti**: i set su sfondo nero e bianco sono due provini su pellicola, con il numero di ogni fotogramma.
 - **Percorsi**: tre rullini (36, 24, 12 pose) per i percorsi di 6 mesi, 3 mesi e un weekend.
-- **Sostieni un percorso**: il pulsante verde nella testata fissa e quello della sezione 10 portano alla pagina
-  `docs/sostieni/` (testo di Vittoria), con la donazione libera su PayPal.me (paypal.me/vlorenzetti982, l'importo lo
-  sceglie chi dona).
+- **Sostieni un percorso**: il pulsante verde nella testata fissa porta alla sezione 10, che spiega che il laboratorio
+  ha un costo e le quattro strade per sostenerlo (scuola, bando, sponsor, donazioni: richiesta di Vittoria del
+  30/12/2026). Da lì «Fai una donazione» porta a `docs/sostieni/`, con la donazione libera su PayPal.me
+  (paypal.me/vlorenzetti982, l'importo lo sceglie chi dona).
 
 Il nome si scrive **PhotoLab4Kids**, come il dominio (richiesta di Vittoria del 05/11/2026).
 

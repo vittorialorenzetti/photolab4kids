@@ -910,7 +910,9 @@ section, .piede { scroll-margin-top: 60px; }
 .formati {
   padding: var(--sezione) max(var(--margine), calc((100% - var(--larghezza)) / 2));
 }
-.formati__intro { max-width: 46ch; font-size: clamp(20px, 1rem + 0.8vw, 26px); line-height: 1.35; margin-bottom: 56px; }
+.formati__intro { max-width: 46ch; font-size: clamp(20px, 1rem + 0.8vw, 26px); line-height: 1.35; margin-bottom: 20px; }
+.formati__costo { margin-bottom: 56px; }
+.formati__costo a { color: var(--verde); font-weight: 600; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 .rullini { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2.5vw, 32px); }
 .rullino {
   display: flex; flex-direction: column;
@@ -957,6 +959,26 @@ section, .piede { scroll-margin-top: 60px; }
   padding: var(--sezione) max(var(--margine), calc((100% - var(--larghezza)) / 2));
 }
 .sostieni h2 { max-width: 18ch; }
+.sostieni__intro { max-width: 40ch; }
+.sostieni__testa { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
+.sostieni__opere { position: relative; aspect-ratio: 1; }
+.sostieni__opere img { position: absolute; background: var(--carta); box-shadow: 0 14px 36px rgb(27 29 31 / 0.28); }
+.sostieni__opere img:first-child { width: 66%; left: 0; top: 6%; transform: rotate(-5deg); }
+.sostieni__opere img:last-child { width: 50%; right: 2%; bottom: 2%; transform: rotate(4deg); }
+@media (max-width: 760px) {
+  .sostieni__testa { grid-template-columns: 1fr; }
+  .sostieni__opere { width: min(76%, 320px); }
+}
+/* le quattro strade per sostenere il costo */
+.modi {
+  list-style: none; margin: clamp(40px, 5vw, 64px) 0 clamp(56px, 7vw, 96px); padding: 0;
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(28px, 3.5vw, 48px) clamp(32px, 6vw, 96px);
+}
+.modi li { border-top: 1.5px solid rgb(245 242 232 / 0.5); padding-top: 20px; }
+.modi h3 { font-size: clamp(24px, 1.2rem + 0.9vw, 34px); margin-bottom: 8px; }
+.modi p { margin: 0; max-width: 46ch; }
+@media (max-width: 760px) { .modi { grid-template-columns: 1fr; } }
+.sostieni__azioni { display: flex; flex-wrap: wrap; gap: 12px 16px; margin: 0; }
 .sostieni__colonne { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
 .bottone {
   display: inline-flex; align-items: center; gap: 12px;
@@ -972,6 +994,7 @@ section, .piede { scroll-margin-top: 60px; }
   border-radius: 3px;
   transition: transform 0.2s;
 }
+.bottone--contorno { background: transparent; color: var(--carta); box-shadow: inset 0 0 0 1.5px var(--carta); }
 .bottone::after { content: "→"; transition: transform 0.2s; }
 .bottone:hover::after { transform: translateX(4px); }
 .sostieni :focus-visible { outline-color: var(--carta); }
