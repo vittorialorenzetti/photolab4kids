@@ -37,6 +37,12 @@ Testi: dal PDF del libro (`../PHOTOLAB4KIDS.pdf`, Canva, agosto 2026) e dal racc
 contatti di Vittoria dal suo sito (vittorialorenzetti.com/about), come le 22 foto del flusso (`flusso-NN.webp`);
 logo dal sito della Fondazione Comoli Ferrari.
 
+## Versione inglese
+
+Le pagine in `docs/en/` si generano da quelle italiane con `python3 -I tools/versione-inglese.py`, che contiene tutte
+le traduzioni: non si modificano a mano. A ogni cambio di testo in italiano si aggiorna lì la traduzione e si rilancia;
+se una frase non corrisponde più, lo script lo segnala. La lingua si cambia da IT / EN nella testata.
+
 ## Immagini
 
 Estratte dal PDF con `tools/prepara-immagini.py` (PyMuPDF + Pillow + numpy) e salvate in WebP in

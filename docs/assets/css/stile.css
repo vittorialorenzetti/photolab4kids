@@ -176,6 +176,10 @@ h1 em, h2 em, h3 em {
 .menu a { text-decoration: none; padding: 6px 0; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size 0.25s; }
 .menu a:hover { background-size: 100% 1.5px; }
 .menu__contatti { color: var(--verde); }
+/* scelta della lingua: quella in uso è in grassetto, l'altra è il link */
+.menu__lingua { display: flex; align-items: center; gap: 10px; }
+.menu__lingua b { font-weight: 800; }
+.menu__lingua a { color: var(--inchiostro-tenue); padding: 10px 4px; margin: 0 -4px; }
 /* il pulsante delle donazioni: la testata è fissa, quindi resta a portata da ogni punto della pagina */
 .menu .menu__sostieni {
   padding: 9px 16px;
@@ -188,7 +192,7 @@ h1 em, h2 em, h3 em {
 }
 .menu .menu__sostieni:hover { background-color: #0a5e39; }
 @media (max-width: 960px) {
-  .menu a:not(.menu__contatti):not(.menu__sostieni) { display: none; }
+  .menu > a:not(.menu__contatti):not(.menu__sostieni) { display: none; }
 }
 @media (max-width: 520px) {
   .testata { gap: 12px; }
@@ -196,12 +200,14 @@ h1 em, h2 em, h3 em {
   .menu { gap: 14px; font-size: 14px; }
   .menu .menu__sostieni { padding: 8px 12px; }
 }
-/* sotto i 410 px «Contatti» non ci sta più accanto al pulsante: resta in fondo alla pagina */
-@media (max-width: 410px) {
+/* sotto i 480 px «Contatti» non ci sta più accanto al pulsante: resta in fondo alla pagina */
+@media (max-width: 480px) {
   .menu__contatti { display: none; }
+  .menu__lingua b { display: none; }
 }
-@media (max-width: 359px) {
-  .testata { gap: 10px; }
+@media (max-width: 374px) {
+  .testata { gap: 8px; }
+  .menu { gap: 10px; }
   .testata .marchio { font-size: 16px; }
   .menu .menu__sostieni { padding: 7px 10px; font-size: 13px; }
 }
@@ -978,6 +984,8 @@ section, .piede { scroll-margin-top: 60px; }
 .modi h3 { font-size: clamp(24px, 1.2rem + 0.9vw, 34px); margin-bottom: 8px; }
 .modi p { margin: 0; max-width: 46ch; }
 @media (max-width: 760px) { .modi { grid-template-columns: 1fr; } }
+/* versione inglese: la traduzione sotto il titolo scritto a gesso */
+.dentro__traduzione { display: block; margin-top: 0.4em; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(24px, 1.2rem + 1.4vw, 44px); letter-spacing: 0; color: var(--gesso); }
 .sostieni__azioni { display: flex; flex-wrap: wrap; gap: 12px 16px; margin: 0; }
 .sostieni__colonne { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
 .bottone {

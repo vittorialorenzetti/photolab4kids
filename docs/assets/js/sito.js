@@ -166,3 +166,9 @@ if (['localhost', '127.0.0.1'].includes(location.hostname) || new URLSearchParam
 
   aggiorna();
 })();
+
+// Cambio di lingua: si resta nella sezione che si stava guardando (gli id sono gli stessi nelle due versioni)
+document.querySelector('.menu__lingua a')?.addEventListener('click', (e) => {
+  const sopra = [...document.querySelectorAll('section[id], footer[id]')].filter((s) => s.getBoundingClientRect().top < innerHeight / 2);
+  e.currentTarget.hash = sopra.length > 1 ? sopra.at(-1).id : '';
+});

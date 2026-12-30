@@ -11,4 +11,6 @@ nel `README.md`; punti aperti e cose da non pubblicare in `NOTE-INTERNE.md` (fuo
   pubblicato.
 - Testi: solo dal PDF e da quanto detto da Vittoria. Niente numeri, prezzi, scuole o partner inventati: se manca
   un dato si lascia un `<span class="da-completare">`.
+- Il sito è in italiano e in inglese: a ogni modifica dei testi in italiano aggiorna la traduzione in
+  `tools/versione-inglese.py` e rilancialo (`python3 -I tools/versione-inglese.py`). `docs/en/` non si tocca a mano.
 - Design: concept «L'altra metà», colori dei capitoli presi dal libro. Niente look da template.
