@@ -18,7 +18,7 @@ Il sito ne fa il suo linguaggio:
   movimento» resta l'immagine ferma.
 - **Guarda**: due nastri di fotografie dei reportage di Vittoria scorrono come un feed; poi il sito chiede di
   fermarsi su una sola foto e, dopo qualche secondo, domanda se si è vista la persona nella radura e mostra come
-  l'hanno disegnata da un bambino. È l'obiettivo del laboratorio (soffermarsi, leggere le immagini) fatto provare.
+  l'ha disegnata un bambino. È l'obiettivo del laboratorio (soffermarsi, leggere le immagini) fatto provare.
 - **La metà che manca**: un foglio bianco copre la metà disegnata; la forbice sulla foto si trascina (o si
   scorre col dito) verso destra e taglia via il foglio. Uno swipe finisce da solo, un tocco apre e richiude.
 - **I capitoli delle opere** hanno i colori delle sezioni del libro: salvia (la metà che manca), carta (io la
