@@ -18,7 +18,7 @@ Il sito ne fa il suo linguaggio:
   movimento» resta l'immagine ferma.
 - **Guarda**: due nastri di fotografie dei reportage di Vittoria scorrono come un feed; poi il sito chiede di
   fermarsi su una sola foto e, dopo qualche secondo, domanda se si è vista la persona nella radura e mostra come
-  l'hanno disegnata due bambini. È l'obiettivo del laboratorio (soffermarsi, leggere le immagini) fatto provare.
+  l'hanno disegnata da un bambino. È l'obiettivo del laboratorio (soffermarsi, leggere le immagini) fatto provare.
 - **La metà che manca**: un foglio bianco copre la metà disegnata; la forbice sulla foto si trascina (o si
   scorre col dito) verso destra e taglia via il foglio. Uno swipe finisce da solo, un tocco apre e richiude.
 - **I capitoli delle opere** hanno i colori delle sezioni del libro: salvia (la metà che manca), carta (io la
@@ -49,9 +49,9 @@ Estratte dal PDF con `tools/prepara-immagini.py` (PyMuPDF + Pillow + numpy) e sa
 `docs/assets/img/`. Lo script raddrizza le immagini che Canva salva ruotate, separa foto e disegno quando stanno
 nello stesso file e taglia i nomi dei bambini scritti sui fogli.
 
-Il secondo disegno della radura (`sentiero-disegno-c.webp`) non viene dal libro: nel PDF i due disegni erano quasi
-uguali e Vittoria ha chiesto un disegno diverso, generato il 05/11/2026 con GPT Image 2 (Higgsfield) dalla foto della
-radura.
+I volti dei bambini sono leggermente sfocati nei file stessi (ritratti, lavagne, sogni, tartaruga e le foto dei
+reportage), su richiesta di Vittoria del 02/01/2027: non vanno ripubblicati gli originali, nemmeno rilanciando lo
+script qui sotto, che li riestrae nitidi.
 
 ```bash
 python3 -I tools/prepara-immagini.py ../PHOTOLAB4KIDS.pdf

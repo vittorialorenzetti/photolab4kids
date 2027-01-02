@@ -420,19 +420,10 @@ section, .piede { scroll-margin-top: 60px; }
 }
 .guarda__domanda p { margin: 0 0 12px; }
 .guarda__piccolo { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 0.5em; letter-spacing: 0; color: rgb(245 242 232 / 0.75); }
-.guarda__disegni {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(16px, 3vw, 40px);
-}
-.guarda__disegni img { box-shadow: 0 18px 40px rgb(0 0 0 / 0.45); }
-.guarda__disegni img:first-child { transform: rotate(-2deg); }
-.guarda__disegni img:last-child { transform: rotate(1.5deg) translateY(18px); }
+.guarda__disegni { max-width: 860px; margin: 0 auto; }
+.guarda__disegni img { display: block; width: 100%; height: auto; box-shadow: 0 18px 40px rgb(0 0 0 / 0.45); transform: rotate(-1.5deg); }
 .js .guarda__domanda, .js .guarda__disegni { opacity: 0; transform: translateY(16px); transition: opacity 0.9s, transform 0.9s; }
 .js .guarda__domanda.visibile, .js .guarda__disegni.visibile { opacity: 1; transform: none; }
-@media (max-width: 600px) { .guarda__disegni { grid-template-columns: 1fr; } }
 
 /* ——— Il laboratorio ——— */
 .laboratorio {

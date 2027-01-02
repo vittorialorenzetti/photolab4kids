@@ -45,9 +45,8 @@ PRINCIPALE = COMUNI + [
     ('Proviamo a fare il contrario: <em>fermiamoci su una sola.</em>', "Let's try the opposite: <em>let's stop at just one.</em>"),
     ("Una foresta fitta; in fondo a una radura di terra rossa, piccola, c'è una persona in piedi.", 'A dense forest; at the far end of a clearing of red earth stands a person, very small.'),
     ('Hai visto la persona in mezzo alla radura?', 'Did you see the person in the middle of the clearing?'),
-    ("Due bambini l'hanno disegnata così.", 'This is how two children drew it.'),
+    ("Un bambino l'ha disegnata così.", 'This is how one child drew it.'),
     ('Disegno a matite colorate della radura: tronchi rossi, chiome verdi e la persona al centro.', 'Coloured pencil drawing of the clearing: red trunks, green treetops and the person in the centre.'),
-    ('Un secondo disegno della radura, a pastelli a cera e pennarello: la persona in piedi al centro di una grande macchia arancione, tra alberi scuri e foglie verdi.', 'A second drawing of the clearing, in wax crayon and felt-tip: the person stands at the centre of a large orange patch, among dark trees and green leaves.'),
     # 01
     ('</span> Il laboratorio</p>', '</span> The workshop</p>'),
     ('La fotografia non è soltanto una tecnica. È un linguaggio.', 'Photography is not just a technique. It is a language.'),
