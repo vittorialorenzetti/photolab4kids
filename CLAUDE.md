@@ -9,8 +9,8 @@ nel `README.md`; punti aperti e cose da non pubblicare in `NOTE-INTERNE.md` (fuo
 - 🔒 Ritratti degli alunni: ok dal 03/11/2026 (Vittoria ha confermato liberatorie e contratto con la scuola), solo
   quelli del PDF del laboratorio. Nomi dei bambini: non pubblicarli. Il repo è pubblico: anche un file non linkato è
   pubblicato.
-- 🔒 I volti dei bambini vanno sempre sfocati leggermente, nel file e non via CSS, prima di aggiungere una foto
-  (richiesta di Vittoria del 02/01/2027).
+- 🔒 I volti dei bambini del laboratorio vanno sempre sfocati leggermente, nel file e non via CSS, prima di
+  aggiungere una foto (richiesta di Vittoria del 02/01/2027). Le fotografie dei suoi reportage restano intatte.
 - Testi: solo dal PDF e da quanto detto da Vittoria. Niente numeri, prezzi, scuole o partner inventati: se manca
   un dato si lascia un `<span class="da-completare">`.
 - Il sito è in italiano e in inglese: a ogni modifica dei testi in italiano aggiorna la traduzione in

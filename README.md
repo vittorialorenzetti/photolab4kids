@@ -49,8 +49,8 @@ Estratte dal PDF con `tools/prepara-immagini.py` (PyMuPDF + Pillow + numpy) e sa
 `docs/assets/img/`. Lo script raddrizza le immagini che Canva salva ruotate, separa foto e disegno quando stanno
 nello stesso file e taglia i nomi dei bambini scritti sui fogli.
 
-I volti dei bambini sono leggermente sfocati nei file stessi (ritratti, lavagne, sogni, tartaruga e le foto dei
-reportage), su richiesta di Vittoria del 02/01/2027: non vanno ripubblicati gli originali, nemmeno rilanciando lo
+I volti dei bambini sono leggermente sfocati nei file stessi (ritratti, lavagne e sogni del laboratorio; non le
+fotografie dei reportage di Vittoria), su richiesta di Vittoria del 02/01/2027: non vanno ripubblicati gli originali, nemmeno rilanciando lo
 script qui sotto, che li riestrae nitidi.
 
 ```bash
